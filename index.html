@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover expressive fashion for women, men, kids, and infants at NIRA."
+    />
+    <title>NIRA — Wear Your Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement-bar">
+      <p>Complimentary shipping on orders over ₹2,999</p>
+      <a href="#shipping-details">Discover the NIRA experience</a>
+    </div>
+
+    <header class="site-header" id="home">
+      <a class="brand" href="#home" aria-label="NIRA home">NIRA<span>.</span></a>
+
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#kids-infants">Kids &amp; Infants</a>
+        <a href="#family-studio">Family Studio</a>
+        <a href="#wedding-atelier">Wedding Atelier</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button wishlist-open-button" id="open-wishlist" type="button" aria-label="Open wishlist">
+          <span aria-hidden="true">♡</span><span class="action-label">Saved</span>
+          <span class="count-badge" id="wishlist-count">0</span>
+        </button>
+        <button class="icon-button bag-open-button" id="open-checkout" type="button" aria-label="Open shopping bag">
+          <span aria-hidden="true">Bag</span>
+          <span class="count-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1756982477644-5dacb3778a89?auto=format&fit=crop&w=2000&q=85"
+          alt="A stylishly dressed family of five outdoors: two parents, a young boy, a young girl, and a toddler"
+          fetchpriority="high"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light">The NIRA edit · 2026</p>
+          <h1 id="hero-title">Wear your<br /><em>story.</em></h1>
+          <p>Thoughtful pieces for every version of you, and every moment worth remembering.</p>
+          <a class="button button-light" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-caption">A new season in softer shades</p>
+      </section>
+
+      <section class="category-section section-shell" aria-labelledby="category-title">
+        <div class="section-heading">
+          <p class="eyebrow">Find your point of view</p>
+          <h2 id="category-title">Shop by category</h2>
+        </div>
+        <div class="category-grid">
+          <button class="category-tile category-women" type="button" data-category-jump="Women">
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" />
+            <span class="category-tile-copy"><span>01 / WOMEN</span><strong>Made to move you</strong><span class="category-arrow">Explore collection ↗</span></span>
+          </button>
+          <button class="category-tile category-men" type="button" data-category-jump="Men">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" />
+            <span class="category-tile-copy"><span>02 / MEN</span><strong>Considered essentials</strong><span class="category-arrow">Explore collection ↗</span></span>
+          </button>
+          <button class="category-tile category-kids" type="button" data-category-jump="Kids">
+            <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" />
+            <span class="category-tile-copy"><span>03 / KIDS</span><strong>Little big moments</strong><span class="category-arrow">Explore collection ↗</span></span>
+          </button>
+          <button class="category-tile category-infants" type="button" data-category-jump="Infants">
+            <img src="https://images.unsplash.com/photo-1622290291720-ac961c43ee30?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" />
+            <span class="category-tile-copy"><span>04 / INFANTS</span><strong>Soft beginnings</strong><span class="category-arrow">Explore collection ↗</span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="trending-section">
+        <div class="section-shell">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="eyebrow">A little inspiration</p>
+              <h2>Trending now</h2>
+            </div>
+            <a class="text-link" href="#shop">Shop all pieces <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="trend-grid">
+            <button class="trend-card trend-one" type="button" data-category-jump="Women">
+              <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=1100&q=80" alt="Elegant evening dress" loading="lazy" />
+              <span><small>THE OCCASION EDIT</small><strong>Moments in motion</strong><em>Discover dresses ↗</em></span>
+            </button>
+            <button class="trend-card trend-two" type="button" data-category-jump="Men">
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1100&q=80" alt="Tailored men's shirt" loading="lazy" />
+              <span><small>THE EVERYDAY EDIT</small><strong>Quiet confidence</strong><em>Discover menswear ↗</em></span>
+            </button>
+            <button class="trend-card trend-three" type="button" data-category-jump="Infants">
+              <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=1100&q=80" alt="Soft cotton baby clothing" loading="lazy" />
+              <span><small>THE LITTLE EDIT</small><strong>Made for wonder</strong><em>Discover babywear ↗</em></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-section section-shell" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading section-heading-row catalog-heading">
+          <div>
+            <p class="eyebrow">Designed for real life</p>
+            <h2 id="shop-title">The NIRA collection</h2>
+            <p class="section-intro">Find the piece that feels like you.</p>
+          </div>
+          <div class="catalog-controls">
+            <label class="search-control">
+              <span class="sr-only">Search products</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="product-search" type="search" placeholder="Search pieces" />
+            </label>
+            <label>
+              <span class="sr-only">Filter by collection</span>
+              <select id="category-filter">
+                <option value="All">All collections</option>
+                <option value="Women">Women</option>
+                <option value="Men">Men</option>
+                <option value="Kids">Kids</option>
+                <option value="Infants">Infants</option>
+              </select>
+            </label>
+            <label>
+              <span class="sr-only">Sort products</span>
+              <select id="sort-products">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+        <div class="product-grid catalog-grid" id="product-catalog"></div>
+        <p class="no-results" id="no-results" hidden>No pieces match your search. Try another word or collection.</p>
+      </section>
+
+      <section class="collection-feature section-shell" id="women" aria-labelledby="women-title">
+        <div class="feature-heading">
+          <div>
+            <p class="eyebrow">01 / WOMEN</p>
+            <h2 id="women-title">For the many<br /><em>ways you are.</em></h2>
+          </div>
+          <p>From heirloom-inspired craft to new-season silhouettes, find something that feels entirely your own.</p>
+        </div>
+        <div class="product-grid preview-grid" id="women-preview"></div>
+        <button class="button button-outline collection-view-all" type="button" data-category-jump="Women">View women's collection</button>
+      </section>
+
+      <section class="collection-feature collection-feature-dark" id="men" aria-labelledby="men-title">
+        <div class="section-shell">
+          <div class="feature-heading">
+            <div>
+              <p class="eyebrow">02 / MEN</p>
+              <h2 id="men-title">Less noise.<br /><em>More meaning.</em></h2>
+            </div>
+            <p>Modern staples, considered tailoring, and tradition reimagined for the way you live now.</p>
+          </div>
+          <div class="product-grid preview-grid" id="men-preview"></div>
+          <button class="button button-outline collection-view-all" type="button" data-category-jump="Men">View men's collection</button>
+        </div>
+      </section>
+
+      <section class="collection-feature section-shell" id="kids-infants" aria-labelledby="kids-title">
+        <div class="feature-heading">
+          <div>
+            <p class="eyebrow">03 / LITTLE ONES</p>
+            <h2 id="kids-title">Big days for<br /><em>little people.</em></h2>
+          </div>
+          <p>Easy layers, playful details, and soft cotton for every small adventure.</p>
+        </div>
+        <div class="product-grid preview-grid" id="kids-preview"></div>
+        <button class="button button-outline collection-view-all" type="button" data-category-jump="Kids">Shop kids &amp; infants</button>
+      </section>
+
+      <section class="family-studio" id="family-studio" aria-labelledby="family-title">
+        <div class="family-image">
+          <img src="https://images.unsplash.com/photo-1756982477644-5dacb3778a89?auto=format&fit=crop&w=1300&q=85" alt="A family sharing a warm outdoor moment in coordinated light outfits" loading="lazy" />
+          <span class="image-label">NIRA FAMILY STUDIO</span>
+        </div>
+        <div class="family-copy">
+          <p class="eyebrow">Made for your together</p>
+          <h2 id="family-title">The family<br /><em>portrait, reimagined.</em></h2>
+          <p>Build a coordinated look for the people who make every occasion yours. Choose each outfit, size, colour, and the details that bring it all together.</p>
+          <form class="custom-form family-form" id="family-form">
+            <div class="form-grid">
+              <label>
+                Family members
+                <select id="family-member-count" name="member-count">
+                  <option value="2">2 members</option>
+                  <option value="3">3 members</option>
+                  <option value="4">4 members</option>
+                  <option value="5" selected>5 members</option>
+                  <option value="6">6 members</option>
+                  <option value="7">7 members</option>
+                  <option value="8">8 members</option>
+                </select>
+              </label>
+              <label>
+                Occasion
+                <select name="occasion" required>
+                  <option value="">Select an occasion</option>
+                  <option>Family photoshoot</option>
+                  <option>Wedding celebration</option>
+                  <option>Festival</option>
+                  <option>Holiday</option>
+                  <option>Other special moment</option>
+                </select>
+              </label>
+            </div>
+            <div class="family-members-grid" id="family-members"></div>
+            <div class="form-grid">
+              <label>
+                Styling direction
+                <select name="coordination" required>
+                  <option value="">Choose one</option>
+                  <option>Matching looks</option>
+                  <option>Coordinated colours</option>
+                  <option>Complementary individual styles</option>
+                </select>
+              </label>
+              <label>
+                Budget (₹)
+                <input name="budget" type="number" min="1" placeholder="e.g. 25000" required />
+              </label>
+            </div>
+            <label>
+              Special instructions
+              <textarea name="instructions" rows="3" placeholder="Tell us about fabrics, fit, or details you have in mind."></textarea>
+            </label>
+            <button class="button button-dark" type="submit">Create a family request <span aria-hidden="true">↗</span></button>
+            <p class="form-feedback" id="family-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="wedding-section section-shell" id="wedding-atelier" aria-labelledby="wedding-title">
+        <div class="wedding-intro">
+          <p class="eyebrow">NIRA WEDDING ATELIER</p>
+          <h2 id="wedding-title">A day, a story,<br /><em>every detail.</em></h2>
+          <p>Wedding dressing made personal, from the first fitting to the last dance.</p>
+          <a class="button button-dark" href="#wedding-request">Begin your wedding story <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="wedding-gallery">
+          <article><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80" alt="Woman wearing a colourful traditional sari" loading="lazy" /><h3>Bridal sarees</h3></article>
+          <article><img src="https://images.unsplash.com/photo-1729347917808-e3e35a462fec?auto=format&fit=crop&w=800&q=80" alt="Man in a refined traditional white outfit" loading="lazy" /><h3>Groom's sherwanis</h3></article>
+          <article><img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=80" alt="Elegant wedding-ready gown" loading="lazy" /><h3>Wedding gowns</h3></article>
+          <article><img src="https://images.unsplash.com/photo-1603189343302-e603f7add05a?auto=format&fit=crop&w=800&q=80" alt="Tailored formalwear for a wedding party" loading="lazy" /><h3>Wedding party</h3></article>
+        </div>
+        <form class="custom-form wedding-form" id="wedding-request">
+          <div class="form-heading">
+            <p class="eyebrow">Your atelier appointment</p>
+            <h3>Tell us what you are dreaming of</h3>
+          </div>
+          <div class="form-grid">
+            <label>Wedding date<input name="wedding-date" type="date" required /></label>
+            <label>Preferred colours<input name="wedding-colours" type="text" placeholder="Ivory, rose, sage..." required /></label>
+            <label>Budget (₹)<input name="wedding-budget" type="number" min="1" placeholder="e.g. 150000" required /></label>
+            <label>Contact email<input name="wedding-email" type="email" placeholder="you@example.com" required /></label>
+          </div>
+          <label>Sizes for your wedding party<textarea name="wedding-sizes" rows="2" placeholder="Include who needs an outfit and their preferred sizes." required></textarea></label>
+          <label>Design preferences<textarea name="wedding-design" rows="3" placeholder="Share silhouettes, fabrics, or details you love." required></textarea></label>
+          <button class="button button-dark" type="submit">Request an atelier consultation <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="wedding-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="customization-section" id="customization" aria-labelledby="customization-title">
+        <div class="customization-copy">
+          <p class="eyebrow eyebrow-light">A little more personal</p>
+          <h2 id="customization-title">Your idea.<br /><em>Our atelier.</em></h2>
+          <p>Have a piece in mind that you cannot find? Tell us what matters and our styling team will help shape your custom request.</p>
+        </div>
+        <form class="custom-form customization-form" id="customization-form">
+          <div class="form-grid">
+            <label>Your name<input name="name" type="text" autocomplete="name" required /></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" required /></label>
+          </div>
+          <label>What are you looking for?
+            <select name="custom-category" required>
+              <option value="">Choose a collection</option>
+              <option>Women</option><option>Men</option><option>Kids</option><option>Infants</option><option>Family outfits</option><option>Wedding attire</option>
+            </select>
+          </label>
+          <label>Tell us about your idea<textarea name="custom-details" rows="4" placeholder="Fit, fabric, occasion, colour, and anything else we should know." required></textarea></label>
+          <button class="button button-light" type="submit">Send a styling request <span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="customization-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="reviews-section section-shell" aria-labelledby="reviews-title">
+        <div class="section-heading">
+          <p class="eyebrow">Notes from the NIRA community</p>
+          <h2 id="reviews-title">Worn, loved, remembered.</h2>
+        </div>
+        <div class="reviews-grid">
+          <blockquote><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p>“The fabric felt beautiful from the first wear. It was the kind of outfit that made the whole evening feel special.”</p><footer>ANANYA R. <span>Occasion edit</span></footer></blockquote>
+          <blockquote><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p>“We found pieces for the whole family without looking too matchy. The little details made it feel like us.”</p><footer>ROHAN &amp; MEERA <span>Family Studio</span></footer></blockquote>
+          <blockquote><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Thoughtful fit, lovely colour, and an easy process. My new favourite place for considered everyday style.”</p><footer>ISHA P. <span>Everyday collection</span></footer></blockquote>
+        </div>
+        <p class="sample-review-note">Sample reviews shown for this storefront prototype.</p>
+      </section>
+
+      <section class="newsletter-section" aria-labelledby="newsletter-title">
+        <div>
+          <p class="eyebrow">A note from NIRA</p>
+          <h2 id="newsletter-title">Good things,<br /><em>occasionally.</em></h2>
+          <p>New collections, thoughtful styling notes, and first looks—never noise.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="newsletter-email">Your email address</label>
+          <div class="newsletter-input-row">
+            <input id="newsletter-email" name="email" type="email" placeholder="you@example.com" required />
+            <button type="submit" aria-label="Subscribe to the newsletter">Join NIRA <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand-block" id="about">
+          <a class="brand brand-footer" href="#home">NIRA<span>.</span></a>
+          <p>Wear Your Story.</p>
+          <p class="footer-about">Clothing for the life you live and the moments you keep. Thoughtful style, made personal.</p>
+        </div>
+        <div class="footer-links">
+          <h2>Explore</h2>
+          <a href="#shop">Shop all</a>
+          <a href="#family-studio">Family Studio</a>
+          <a href="#wedding-atelier">Wedding Atelier</a>
+          <a href="#about">About NIRA</a>
+        </div>
+        <div class="footer-links" id="shipping">
+          <h2>Service</h2>
+          <a href="#shipping-details">Shipping information</a>
+          <a href="#returns">Returns &amp; exchanges</a>
+          <a href="#contact">Contact</a>
+          <p class="service-note">Demo storefront · India</p>
+        </div>
+        <div class="footer-contact" id="contact">
+          <h2>Stay in touch</h2>
+          <p>Questions or a special request? Leave us a note.</p>
+          <form id="contact-form">
+            <label class="sr-only" for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" placeholder="Your email" required />
+            <label class="sr-only" for="contact-message">Your message</label>
+            <textarea id="contact-message" name="message" rows="2" placeholder="How can we help?" required></textarea>
+            <button type="submit">Send an enquiry ↗</button>
+          </form>
+          <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-policies">
+        <details id="shipping-details">
+          <summary>Shipping information</summary>
+          <p>Standard shipping is complimentary on demo orders over ₹2,999. Other orders show a ₹99 sample shipping fee at checkout. Delivery timelines and tracking are not active in this prototype.</p>
+        </details>
+        <details id="returns">
+          <summary>Returns &amp; exchanges</summary>
+          <p>For a real order, unworn items with tags would be eligible for a return or size exchange request within 7 days of delivery. Custom and made-to-order pieces would need individual review. This prototype does not accept or process actual orders or returns.</p>
+        </details>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NIRA. Wear Your Story.</span>
+        <span>Thoughtful style, for every story.</span>
+      </div>
+    </footer>
+
+    <dialog class="modal-dialog product-dialog" id="product-dialog" aria-labelledby="product-dialog-title">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close product details">×</button>
+      <div id="product-detail-content"></div>
+    </dialog>
+
+    <dialog class="modal-dialog wishlist-dialog" id="wishlist-dialog" aria-labelledby="wishlist-title">
+      <div class="dialog-heading">
+        <div><p class="eyebrow">Kept close</p><h2 id="wishlist-title">Your saved pieces</h2></div>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close wishlist">×</button>
+      </div>
+      <div class="wishlist-grid product-grid" id="wishlist-products"></div>
+      <p class="empty-state" id="wishlist-empty">Your wishlist is waiting for its first favourite.</p>
+    </dialog>
+
+    <dialog class="modal-dialog checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+      <div class="dialog-heading">
+        <div><p class="eyebrow">Your NIRA edit</p><h2 id="checkout-title">Shopping bag</h2></div>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="checkout-layout" id="checkout-layout">
+        <section class="checkout-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">Order summary</h3>
+          <p class="empty-state" id="cart-empty">Your bag is empty. Find something that feels like you.</p>
+          <ul class="cart-items" id="cart-items"></ul>
+          <div class="summary-lines">
+            <p><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></p>
+            <p><span>Shipping</span><strong id="shipping-fee">₹0</strong></p>
+            <p class="summary-total"><span>Total</span><strong id="cart-total">₹0</strong></p>
+          </div>
+          <p class="shipping-hint" id="shipping-hint"></p>
+        </section>
+        <form class="checkout-form" id="checkout-form">
+          <p class="checkout-demo-note">Prototype checkout only: no order is submitted and no payment is processed. Use sample details. A secure backend and payment provider are required for live payments.</p>
+          <div class="form-grid">
+            <label>Full name<input name="customer-name" type="text" autocomplete="name" required /></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" required /></label>
+            <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required /></label>
+            <label>City<input name="city" type="text" autocomplete="address-level2" required /></label>
+            <label class="span-full">Delivery address<textarea name="address" autocomplete="street-address" rows="2" required></textarea></label>
+            <label>PIN code<input name="pin" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" placeholder="6 digits" required /></label>
+          </div>
+          <fieldset class="payment-options">
+            <legend>Payment method</legend>
+            <label><input name="payment-method" type="radio" value="Cash on Delivery" required /> Cash on Delivery</label>
+            <label><input name="payment-method" type="radio" value="UPI" /> UPI</label>
+            <label><input name="payment-method" type="radio" value="Debit/Credit Card" /> Debit / Credit Card</label>
+            <label><input name="payment-method" type="radio" value="Net Banking" /> Net Banking</label>
+          </fieldset>
+          <button class="button button-dark checkout-submit" id="place-order-button" type="submit">Place demo order · <span id="checkout-total">₹0</span></button>
+          <p class="form-feedback" id="checkout-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="order-confirmation" id="order-confirmation" hidden>
+        <span aria-hidden="true">✓</span>
+        <h3>Thank you for your story.</h3>
+        <p id="confirmation-copy"></p>
+        <button class="button button-dark" type="button" data-close-dialog>Continue browsing</button>
+      </div>
+    </dialog>
+  </body>
+</html>
